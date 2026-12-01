@@ -1,9 +1,9 @@
 ---
 nazev: Údržba webového serveru
-zacatek: 2026-12-02 22:00
-konec: 2026-12-02 23:00
+zacatek: 2026-12-01 10:00
+konec: 2026-12-01 11:00
 sluzby: weby, panel
-dopad: Weby a ovládací panel mohou být během údržby několik minut nedostupné. E-mail a DNS zůstávají v provozu.
+dopad: Přepnutí proběhlo bez zaznamenaného výpadku, weby i ovládací panel fungovaly. E-mail a DNS se údržby netýkaly.
 ---
 
-Měníme software webového serveru. Samotné přepnutí trvá několik minut, potom ověřujeme všechny weby. Schránek, odesílání pošty ani DNS se údržba netýká.
+Vyměnili jsme software webového serveru za aktuální, plně podporovanou verzi a všechny weby jsme po přepnutí ověřili.
